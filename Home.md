@@ -2,7 +2,7 @@
 
 Este es un proyecto para la materia "Desarrollo de videojuegos".
 
-Nuestro videojuego sera de tipo plataforma que tendra como protagonista un Indígena Colombiano, que deberá pasar por épocas de la historia de Colombia, para liberar a la población.
+Nuestro videojuego sera de tipo plataforma y tendrá como protagonista un Indígena Colombiano, que deberá pasar por épocas de la historia de Colombia, para liberar a la población.
 
 ![](https://1.bp.blogspot.com/-UfvArmziF2o/TrmdbTtZDDI/AAAAAAAAABE/9kQ4BX5W4TE/s1600/epoca+colonial.jpg)
 
